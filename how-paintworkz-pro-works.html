@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How PaintWorkz Pro Works: From Measure Sheet to Invoice &mdash; PaintWorkz Pro</title>
+<meta name="description" content="A step-by-step guide to PaintWorkz Pro, the spray shop app: shop setup, measuring jobs, paint formulas and mixing cards, PDFs, labels and QR codes, scheduling, completing jobs, reports, staff logins and plans.">
+<link rel="canonical" href="https://paintworkzpro.com.au/how-paintworkz-pro-works.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PaintWorkz Pro">
+<meta property="og:url" content="https://paintworkzpro.com.au/how-paintworkz-pro-works.html">
+<meta property="og:title" content="How PaintWorkz Pro Works: From Measure Sheet to Invoice">
+<meta property="og:description" content="A step-by-step guide to PaintWorkz Pro, the spray shop app: shop setup, measuring jobs, paint formulas and mixing cards, PDFs, labels and QR codes, scheduling, completing jobs, reports, staff logins and plans.">
+<meta property="og:image" content="https://paintworkzpro.com.au/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How PaintWorkz Pro Works: From Measure Sheet to Invoice","description":"A step-by-step guide to PaintWorkz Pro, the spray shop app: shop setup, measuring jobs, paint formulas and mixing cards, PDFs, labels and QR codes, scheduling, completing jobs, reports, staff logins and plans.","author":{"@type":"Person","name":"Colin Bedford"},"publisher":{"@type":"Organization","name":"PaintWorkz Pro","url":"https://paintworkzpro.com.au/"},"datePublished":"2026-11-16","dateModified":"2026-11-16","mainEntityOfPage":"https://paintworkzpro.com.au/how-paintworkz-pro-works.html","image":"https://paintworkzpro.com.au/og-image.png","inLanguage":"en-AU"}</script>
+<style>
+  :root {
+    --gold: #d4af37; --gold-light: #f0d060;
+    --black: #0a0a0a; --dark: #111111; --card: #1a1a1a;
+    --border: #2a2a2a; --text: #e8e8e8; --muted: #888; --green: #4caf50;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--black); color: var(--text); font-family: 'DM Sans', sans-serif; font-size: 16px; line-height: 1.6; }
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 40px; background: rgba(10,10,10,0.95);
+    backdrop-filter: blur(12px); border-bottom: 1px solid rgba(212,175,55,0.15);
+  }
+  .nav-logo { font-family: 'Bebas Neue', sans-serif; font-size: 24px; letter-spacing: 2px; color: var(--gold); text-decoration: none; }
+  .nav-logo span { color: #fff; }
+  .nav-links { display: flex; gap: 32px; align-items: center; }
+  .nav-links a { color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px; transition: color 0.2s; }
+  .nav-links a:hover, .nav-links a.active { color: var(--gold); }
+  .nav-cta { background: var(--gold) !important; color: #000 !important; padding: 9px 20px; border-radius: 6px; font-weight: 700 !important; }
+  .nav-cta:hover { background: var(--gold-light) !important; }
+  main { max-width: 1000px; margin: 0 auto; padding: 140px 24px 100px; }
+  .section-tag { font-size: 11px; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 3px; margin-bottom: 14px; display: block; }
+  h1 { font-family: 'Bebas Neue', sans-serif; font-size: clamp(36px, 6vw, 64px); letter-spacing: 2px; color: #fff; line-height: 1; margin-bottom: 16px; }
+  .lead { font-size: 18px; color: var(--muted); font-weight: 300; margin-bottom: 56px; }
+  footer { background: var(--dark); border-top: 1px solid var(--border); padding: 32px 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  .footer-logo { font-family: 'Bebas Neue', sans-serif; font-size: 20px; color: var(--gold); letter-spacing: 2px; }
+  .footer-logo span { color: #fff; }
+  .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+  .footer-links a { font-size: 13px; color: var(--muted); text-decoration: none; }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-copy { font-size: 12px; color: var(--muted); width: 100%; text-align: center; margin-top: 8px; }
+  
+  article { max-width: 760px; }
+  article h2 { font-family: 'Bebas Neue', sans-serif; font-size: 34px; letter-spacing: 1.5px; color: #fff; margin: 48px 0 14px; line-height: 1.1; }
+  article h3 { font-size: 17px; font-weight: 700; color: var(--gold); margin: 28px 0 8px; }
+  article p { color: var(--text); margin-bottom: 16px; }
+  article ul, article ol { margin: 0 0 18px 22px; }
+  article li { margin-bottom: 8px; }
+  article strong { color: #fff; }
+  .byline { font-size: 13px; color: var(--muted); margin: -36px 0 40px; }
+  .box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 22px 0; }
+  .box.gold { border-color: rgba(212,175,55,0.35); background: rgba(212,175,55,0.06); }
+  .box p:last-child { margin-bottom: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 18px 0 24px; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--gold); font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  .table-wrap { overflow-x: auto; }
+  .cta { margin: 56px 0 0; padding: 32px; border-radius: 16px; background: linear-gradient(160deg, #1e1a0a, #1a1a1a); border: 1px solid rgba(212,175,55,0.35); }
+  .cta h2 { margin-top: 0; }
+  .btn { display: inline-block; background: var(--gold); color: #000; font-weight: 700; padding: 13px 26px; border-radius: 8px; text-decoration: none; margin-top: 6px; }
+  .btn:hover { background: var(--gold-light); }
+  .muted { color: var(--muted); font-size: 13px; }
+  @media (max-width: 768px) { nav { padding: 14px 20px; } .nav-links { display: none; } main { padding: 110px 16px 72px; } footer { flex-direction: column; text-align: center; } .cta { padding: 24px 18px; } th, td { padding: 8px 6px; } }
+
+  .guide-list { display: grid; gap: 16px; margin-top: 8px; }
+  .guide-card { display: block; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; text-decoration: none; transition: border-color .2s; }
+  .guide-card:hover { border-color: var(--gold); }
+  .guide-card .tag { font-size: 11px; color: var(--gold); text-transform: uppercase; letter-spacing: 2px; font-weight: 700; }
+  .guide-card h3 { color: #fff; margin: 6px 0 6px; font-size: 18px; }
+  .guide-card p { color: var(--muted); font-size: 14px; margin: 0; }
+  .related { margin-top: 40px; font-size: 14px; color: var(--muted); }
+  .related a { color: var(--gold); }
+
+  .toc { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 24px; margin: 24px 0 8px; }
+  .toc p { margin: 0 0 8px; color: var(--gold); font-size: 12px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; }
+  .toc ol { margin: 0; padding-left: 20px; }
+  .toc li { margin: 4px 0; }
+  .toc a { color: #ddd; text-decoration: none; }
+  .toc a:hover { color: var(--gold); }
+  .plan { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); border-radius: 999px; padding: 1px 8px; margin-left: 6px; vertical-align: middle; }
+</style>
+</head>
+
+<body>
+<nav>
+  <a href="/" class="nav-logo">PaintWorkz<span> Pro</span></a>
+  <div class="nav-links">
+    <a href="/#features">Features</a>
+    <a href="/guides.html">Guides</a>
+    <a href="/pricing.html">Pricing</a>
+    <a href="/#about">About</a>
+    <a href="https://app.paintworkzpro.com.au/" class="nav-cta" target="_blank">Open App &rarr;</a>
+  </div>
+</nav>
+<main>
+<article>
+  <span class="section-tag">App Guide</span>
+  <h1>How PaintWorkz Pro Works</h1>
+  <p class="lead">Measure the job once &mdash; quotes, mixing cards, labels, the schedule and the invoice all come from that.</p>
+  <p class="byline">By Colin Bedford, Paintworkz &mdash; a 2 pac spray shop in Hamilton, Victoria &middot; Updated November 2026</p>
+
+  <p>I built PaintWorkz Pro inside my own 2 pac shop, because I was sick of writing the same job out five times: on the measure sheet, the quote, the mixing card, the labels and the invoice. The idea is simple: <strong>measure the job once, and everything else comes from that.</strong></p>
+  <p>This guide walks through how the app works, in the order a job moves through a shop.</p>
+
+  <div class="toc">
+    <p>In this guide</p>
+    <ol>
+      <li><a href="#setup">Set up your shop once</a></li>
+      <li><a href="#measure">Measure the job</a></li>
+      <li><a href="#paint">Paint formulas and mixing cards</a></li>
+      <li><a href="#forms">Print the paperwork</a></li>
+      <li><a href="#labels">Labels and QR codes</a></li>
+      <li><a href="#schedule">Schedule the job</a></li>
+      <li><a href="#complete">Complete the job</a></li>
+      <li><a href="#reports">Reports</a></li>
+      <li><a href="#staff">Staff logins</a></li>
+      <li><a href="#devices">Phones, tablets and the office PC</a></li>
+      <li><a href="#plans">What each plan includes</a></li>
+    </ol>
+  </div>
+
+  <h2 id="setup">1. Set up your shop once</h2>
+  <p>Before your first job, spend ten minutes in <strong>Admin</strong>. Everything you enter here fills in automatically from then on.</p>
+  <ul>
+    <li><strong>Company details and logo</strong> &mdash; business name, ABN, address and phone. They go on every PDF: estimates, quotes, invoices and supply dockets.</li>
+    <li><strong>Units, currency and paper</strong> &mdash; metric (mm, m&sup2;, litres) or imperial (inches, square feet, gallons), your currency and tax, and A4 or US Letter paper.</li>
+    <li><strong>Paint brands</strong> &mdash; the brands you use, so the right one fills in on new jobs.</li>
+    <li><strong>Door profiles</strong> &mdash; Plain, Shaker, J-Mould and so on. Each profile links to a row in your price matrix.</li>
+    <li><strong>Price matrix</strong><span class="plan">Pro</span> &mdash; your price per profile and finish, plus colour surcharges, delivery, freight, clear coats and Cut To Size board supply.</li>
+    <li><strong>Clients</strong> &mdash; add them once and pick them from a list on every job.</li>
+    <li><strong>Schedule defaults</strong> &mdash; how many days each stage normally takes, plus public holidays and shop closures.</li>
+  </ul>
+
+  <h2 id="measure">2. Measure the job</h2>
+  <p>The <strong>Measure</strong> tab replaces the paper measure sheet. Fill in the job details (client, job number, date received, colour and finish), then add each part:</p>
+  <ul>
+    <li><strong>Part type</strong> &mdash; door, drawer, panel or custom, with a short description such as PANTRY DOOR.</li>
+    <li><strong>Height, width and quantity</strong> &mdash; in mm or inches.</li>
+    <li><strong>Profile and thickness</strong> &mdash; the profile sets the price; thickness shows on the label and docket.</li>
+    <li><strong>Sides and edges</strong> &mdash; single side, double side, or single side with an edge return, and which edges get painted.</li>
+    <li><strong>Extras</strong> &mdash; glass doors (charged on the visible face only) and Cut To Size parts that include board supply.</li>
+  </ul>
+  <p>The area adds up as you go, in m&sup2; or square feet, and the price builds with it. Each part keeps its own colour and finish, so a two-tone kitchen or a matt island in a satin job is no problem.</p>
+  <div class="box gold">
+    <p><strong>Why it matters:</strong> every PDF, label and report below comes from this one record. Nothing gets retyped, so a size can't be right on the invoice and wrong on the label.</p>
+  </div>
+
+  <h2 id="paint">3. Paint formulas and mixing cards</h2>
+  <p>The <strong>Database</strong> tab holds your formula library: the base code, tinter codes and gram amounts for every colour you spray. The same colour can be saved in more than one finish &mdash; matt and satin often use different bases &mdash; and the app picks the right one for each part.</p>
+  <ul>
+    <li><strong>Mixing card</strong> &mdash; the formula scaled to the litres the job needs, ready to hand to whoever mixes. Tinters stay in grams.</li>
+    <li><strong>Paint stock ledger</strong> &mdash; base litres and tinter grams on hand. Book deliveries in, set low-stock alerts, and stock comes off automatically when a job is completed.</li>
+    <li><strong>Paint order</strong> &mdash; an order form for your paint supplier.</li>
+  </ul>
+  <p>For how much to mix in the first place, see <a href="/how-much-2-pac-paint-per-square-metre.html" style="color:var(--gold);">How Much 2 Pac Paint per Square Metre?</a></p>
+
+  <h2 id="forms">4. Print the paperwork</h2>
+  <p>The <strong>Forms</strong> tab turns the measured job into PDFs. Each one is ready to print, email or save.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Form</th><th>What it&rsquo;s for</th></tr>
+    <tr><td>Supply Docket</td><td>Every part with sizes, finish and colour &mdash; the job checklist, and the list the client signs for</td></tr><tr><td>Mixing Card</td><td>Base and tinter amounts for the spray booth</td></tr><tr><td>Cover Sheet</td><td>One-page job summary for the front of the job folder</td></tr><tr><td>Estimate <span class="plan">Pro</span></td><td>Cost breakdown by colour, with the area and price of every part</td></tr><tr><td>Quote <span class="plan">Pro</span></td><td>A formal quote to send to the client</td></tr><tr><td>Invoice <span class="plan">Pro</span></td><td>A tax invoice with your company details and the full job breakdown</td></tr><tr><td>Paint Order</td><td>Order form for your paint supplier</td></tr><tr><td>Labels</td><td>Shop label, part labels and job labels (see below)</td></tr><tr><td>A3 Schedule</td><td>The work schedule on one A3 sheet (11&times;17 in the US)</td></tr><tr><td>Batch Print <span class="plan">Pro</span></td><td>Several forms for a job in one go</td></tr>
+  </table></div>
+  <p>Pricing for estimates and quotes comes straight from your price matrix. If you&rsquo;re working out what to charge, start with <a href="/how-to-price-2-pac-cabinet-doors.html" style="color:var(--gold);">How to Price 2 Pac Cabinet Doors</a>.</p>
+
+  <h2 id="labels">5. Labels and QR codes</h2>
+  <ul>
+    <li><strong>Shop label</strong> &mdash; a compact label for the job in the booth: job number, client, colour, finish and a QR code.</li>
+    <li><strong>Part labels</strong> &mdash; adhesive labels for individual parts. Pick the parts, set how many of each, and choose your label sheet. US Letter sheets (Avery 5164, 5163, 5162) are included.</li>
+    <li><strong>Job label</strong> &mdash; a full-page label for the whole job, or several per sheet for wrapped parts and courier boxes. There&rsquo;s a blank version to fill in by hand.</li>
+  </ul>
+  <p>Scan a label&rsquo;s QR code with any phone to see the job summary. On a phone that&rsquo;s logged in to the shop&rsquo;s account, it shows every part in the job. More on keeping track of parts in <a href="/tracking-parts-in-a-spray-shop.html" style="color:var(--gold);">Tracking Parts Through a Spray Shop</a>.</p>
+
+  <h2 id="schedule">6. Schedule the job</h2>
+  <p>The <strong>Schedule</strong> tab shows every active job as a bar across the days, through its stages: <strong>Measure, Sand 1, Undercoat, Sand 2, Inspect, Topcoat and Complete</strong>.</p>
+  <ul>
+    <li>New jobs use your default number of days for each stage. Change any job by tapping Edit on its row.</li>
+    <li>Public holidays and shop closures are left out, so dates are counted in working days.</li>
+    <li>Jobs that are overdue or close to their deadline show up as alerts at the top.</li>
+    <li>The bar at the bottom shows your active jobs, tasks done and the total area still to spray.</li>
+  </ul>
+  <p>More on lead times and capacity in <a href="/spray-shop-scheduling-lead-times.html" style="color:var(--gold);">How to Schedule a Spray Shop</a>.</p>
+
+  <h2 id="complete">7. Complete the job</h2>
+  <p>When a job is done, mark it complete and pick the completion date. The forms you&rsquo;ve chosen in your settings print with it (for example, the supply docket to go out with the job), and the paint used comes off your stock. Completed jobs move to <strong>History</strong> and are archived after a while, so your active list stays short. You can still open, reprint or reopen any old job, and the formula is still there when a client wants two more doors next year.</p>
+  <p>You can also take photos on a job and link them to a part &mdash; handy for damage that arrived with the parts.</p>
+
+  <h2 id="reports">8. Reports<span class="plan">Pro</span></h2>
+  <p>Pick a date range (and a client, if you like) and the <strong>Reports</strong> screen shows:</p>
+  <ul>
+    <li>jobs, parts and total area sprayed, plus undercoat still to do</li>
+    <li>estimated revenue, paint cost and gross margin</li>
+    <li>average turnaround days, with closures left out</li>
+    <li>top colours, a client breakdown and area completed each month</li>
+  </ul>
+  <p>It&rsquo;s the quickest way to see whether you&rsquo;re busier than last month, and whether the work is actually paying.</p>
+
+  <h2 id="staff">9. Staff logins<span class="plan">Pro</span></h2>
+  <p>Shop floor staff get their own login with an email and a 4-digit PIN. They can see jobs, history, the formula database, supply dockets, mixing cards and labels &mdash; but <strong>not</strong> admin, pricing, estimates, quotes or invoices. The booth gets what it needs, and your prices stay in the office.</p>
+
+  <h2 id="devices">10. Phones, tablets and the office PC</h2>
+  <p>PaintWorkz Pro runs in the web browser, so there&rsquo;s nothing to install &mdash; though you can add it to your phone&rsquo;s home screen like an app. Jobs and settings sync between devices, so a job measured on a phone on site is on the office PC when you get back. If the signal drops, keep working; it catches up when you&rsquo;re back online.</p>
+
+  <h2 id="plans">11. What each plan includes</h2>
+  <div class="table-wrap"><table>
+    <tr><th>Plan</th><th>Includes</th></tr>
+    <tr><td><strong>Free</strong></td><td>Up to 3 jobs: measuring, mixing cards, supply dockets, the schedule and your client list. No card needed.</td></tr><tr><td><strong>Solo</strong></td><td>Unlimited jobs, the formula library, paint stock ledger, labels and cloud sync. 7-day free trial.</td></tr><tr><td><strong>Pro</strong></td><td>Everything in Solo, plus the price matrix, estimates, quotes, invoices, reports, staff logins and batch printing.</td></tr>
+  </table></div>
+  <p>Prices for your country are on the <a href="/pricing.html" style="color:var(--gold);">pricing page</a>.</p>
+
+
+  <div class="cta">
+    <h2>Try it on a real job</h2>
+    <p>The free plan gives you 3 full jobs with no card needed. Measure one of this week&rsquo;s jobs and print the supply docket and mixing card from it.</p>
+    <a href="https://app.paintworkzpro.com.au/" class="btn" target="_blank">Try PaintWorkz Pro free &rarr;</a>
+    <p class="muted" style="margin-top:12px;">Free plan with 3 full jobs. No card needed. <a href="/pricing.html" style="color:var(--gold);">See pricing</a></p>
+  </div>
+  <p class="related">More spray shop guides: <a href="/guides.html">see all guides</a>.</p>
+</article>
+</main>
+<footer>
+  <div class="footer-logo">PaintWorkz<span> Pro</span></div>
+  <div class="footer-links">
+    <a href="/">Home</a>
+    <a href="/pricing.html">Pricing</a>
+    <a href="/guides.html">Guides</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/refund.html">Refund Policy</a>
+    <a href="https://app.paintworkzpro.com.au/" target="_blank">Open App</a>
+  </div>
+  <div class="footer-copy">Questions? <a href="mailto:support@paintworkzpro.com.au" style="color:var(--gold); text-decoration:none;">support@paintworkzpro.com.au</a><br>&copy; 2026 Colin Bedford (ABN 90 419 649 257) &middot; Victoria, Australia</div>
+</footer>
+</body>
+</html>

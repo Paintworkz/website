@@ -1,0 +1,9 @@
+3 files - ALL go at the TOP level of the website repo (Paintworkz/website), NOT in any folder:
+
+1. how-paintworkz-pro-works.html   -> NEW page (the "How PaintWorkz Pro Works" guide)
+2. guides.html                     -> replaces the old one (new guide added at the top of the list)
+3. sitemap.xml                     -> replaces the old one (new page added)
+
+The header on GitHub should just say "website" (not website / us etc) when you upload.
+After uploading: Google Search Console -> Sitemaps -> resubmit sitemap.xml,
+and URL Inspection -> https://paintworkzpro.com.au/how-paintworkz-pro-works.html -> Request indexing.
