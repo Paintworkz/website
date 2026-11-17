@@ -21,7 +21,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How PaintWorkz Pro Works: From Measure Sheet to Invoice","description":"A step-by-step guide to PaintWorkz Pro, the spray shop app: shop setup, measuring jobs, paint formulas and mixing cards, PDFs, labels and QR codes, scheduling, completing jobs, reports, staff logins and plans.","author":{"@type":"Person","name":"Colin Bedford"},"publisher":{"@type":"Organization","name":"PaintWorkz Pro","url":"https://paintworkzpro.com.au/"},"datePublished":"2026-11-16","dateModified":"2026-11-16","mainEntityOfPage":"https://paintworkzpro.com.au/how-paintworkz-pro-works.html","image":"https://paintworkzpro.com.au/og-image.png","inLanguage":"en-AU"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How PaintWorkz Pro Works: From Measure Sheet to Invoice","description":"A step-by-step guide to PaintWorkz Pro, the spray shop app: shop setup, measuring jobs, paint formulas and mixing cards, PDFs, labels and QR codes, scheduling, completing jobs, reports, staff logins and plans.","author":{"@type":"Person","name":"Colin Bedford"},"publisher":{"@type":"Organization","name":"PaintWorkz Pro","url":"https://paintworkzpro.com.au/"},"datePublished":"2026-11-17","dateModified":"2026-11-17","mainEntityOfPage":"https://paintworkzpro.com.au/how-paintworkz-pro-works.html","image":"https://paintworkzpro.com.au/og-image.png","inLanguage":"en-AU"}</script>
 <style>
   :root {
     --gold: #d4af37; --gold-light: #f0d060;
@@ -93,6 +93,12 @@
   .toc li { margin: 4px 0; }
   .toc a { color: #ddd; text-decoration: none; }
   .toc a:hover { color: var(--gold); }
+  figure { margin: 28px 0; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); }
+  figure figcaption { color: var(--muted, #999); font-size: 13px; margin-top: 8px; text-align: center; }
+  .fig-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 28px 0; }
+  .fig-pair figure { margin: 0; }
+  @media (max-width: 640px) { .fig-pair { grid-template-columns: 1fr; } }
   .plan { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); border-radius: 999px; padding: 1px 8px; margin-left: 6px; vertical-align: middle; }
 </style>
 </head>
@@ -157,6 +163,10 @@
     <li><strong>Extras</strong> &mdash; glass doors (charged on the visible face only) and Cut To Size parts that include board supply.</li>
   </ul>
   <p>The area adds up as you go, in m&sup2; or square feet, and the price builds with it. Each part keeps its own colour and finish, so a two-tone kitchen or a matt island in a satin job is no problem.</p>
+  <div class="fig-pair">
+    <figure><img src="/how-it-works-measure.jpg" alt="PaintWorkz Pro Measure tab: job details, colour, part type, profile, size, paint mode and edges" width="861" height="998" loading="lazy"><figcaption>The Measure tab: job details, colour and finish, then each part.</figcaption></figure>
+    <figure><img src="/how-it-works-parts-list.jpg" alt="PaintWorkz Pro parts list with sizes, profile, finish and area for each part" width="866" height="997" loading="lazy"><figcaption>The parts list builds as you go, with the area of every part.</figcaption></figure>
+  </div>
   <div class="box gold">
     <p><strong>Why it matters:</strong> every PDF, label and report below comes from this one record. Nothing gets retyped, so a size can't be right on the invoice and wrong on the label.</p>
   </div>
@@ -168,6 +178,7 @@
     <li><strong>Paint stock ledger</strong> &mdash; base litres and tinter grams on hand. Book deliveries in, set low-stock alerts, and stock comes off automatically when a job is completed.</li>
     <li><strong>Paint order</strong> &mdash; an order form for your paint supplier.</li>
   </ul>
+  <figure><img src="/how-it-works-formulas.jpg" alt="PaintWorkz Pro formula library showing base codes, tinters and the sizes each formula is checked for" width="884" height="616" loading="lazy"><figcaption>The formula library: base codes, tinters and finish for every colour.</figcaption></figure>
   <p>For how much to mix in the first place, see <a href="/how-much-2-pac-paint-per-square-metre.html" style="color:var(--gold);">How Much 2 Pac Paint per Square Metre?</a></p>
 
   <h2 id="forms">4. Print the paperwork</h2>
@@ -176,6 +187,7 @@
     <tr><th>Form</th><th>What it&rsquo;s for</th></tr>
     <tr><td>Supply Docket</td><td>Every part with sizes, finish and colour &mdash; the job checklist, and the list the client signs for</td></tr><tr><td>Mixing Card</td><td>Base and tinter amounts for the spray booth</td></tr><tr><td>Cover Sheet</td><td>One-page job summary for the front of the job folder</td></tr><tr><td>Estimate <span class="plan">Pro</span></td><td>Cost breakdown by colour, with the area and price of every part</td></tr><tr><td>Quote <span class="plan">Pro</span></td><td>A formal quote to send to the client</td></tr><tr><td>Invoice <span class="plan">Pro</span></td><td>A tax invoice with your company details and the full job breakdown</td></tr><tr><td>Paint Order</td><td>Order form for your paint supplier</td></tr><tr><td>Labels</td><td>Shop label, part labels and job labels (see below)</td></tr><tr><td>A3 Schedule</td><td>The work schedule on one A3 sheet (11&times;17 in the US)</td></tr><tr><td>Batch Print <span class="plan">Pro</span></td><td>Several forms for a job in one go</td></tr>
   </table></div>
+  <figure><img src="/how-it-works-forms.jpg" alt="PaintWorkz Pro Forms tab with supply docket, estimate, mixing card, quote, paint order, invoice, labels, A3 schedule and batch print" width="1079" height="995" loading="lazy"><figcaption>The Forms tab: every PDF from one measured job.</figcaption></figure>
   <p>Pricing for estimates and quotes comes straight from your price matrix. If you&rsquo;re working out what to charge, start with <a href="/how-to-price-2-pac-cabinet-doors.html" style="color:var(--gold);">How to Price 2 Pac Cabinet Doors</a>.</p>
 
   <h2 id="labels">5. Labels and QR codes</h2>
@@ -184,7 +196,7 @@
     <li><strong>Part labels</strong> &mdash; adhesive labels for individual parts. Pick the parts, set how many of each, and choose your label sheet. US Letter sheets (Avery 5164, 5163, 5162) are included.</li>
     <li><strong>Job label</strong> &mdash; a full-page label for the whole job, or several per sheet for wrapped parts and courier boxes. There&rsquo;s a blank version to fill in by hand.</li>
   </ul>
-  <p>Scan a label&rsquo;s QR code with any phone to see the job summary. On a phone that&rsquo;s logged in to the shop&rsquo;s account, it shows every part in the job. More on keeping track of parts in <a href="/tracking-parts-in-a-spray-shop.html" style="color:var(--gold);">Tracking Parts Through a Spray Shop</a>.</p>
+  <p>Scan a label&rsquo;s QR code with any phone &mdash; no app or login needed &mdash; and it opens a live supply docket for the job: your shop&rsquo;s name, the colours, the due date and every part with its size, profile and edges. Prices are never shown. Scan a part label and that part is highlighted. More on keeping track of parts in <a href="/tracking-parts-in-a-spray-shop.html" style="color:var(--gold);">Tracking Parts Through a Spray Shop</a>.</p>
 
   <h2 id="schedule">6. Schedule the job</h2>
   <p>The <strong>Schedule</strong> tab shows every active job as a bar across the days, through its stages: <strong>Measure, Sand 1, Undercoat, Sand 2, Inspect, Topcoat and Complete</strong>.</p>
@@ -194,11 +206,12 @@
     <li>Jobs that are overdue or close to their deadline show up as alerts at the top.</li>
     <li>The bar at the bottom shows your active jobs, tasks done and the total area still to spray.</li>
   </ul>
+  <figure><img src="/how-it-works-schedule.jpg" alt="PaintWorkz Pro schedule chart showing each job through sanding, undercoat, topcoat, inspection and completion" width="1200" height="631" loading="lazy"><figcaption>The schedule in a working shop (job names blurred).</figcaption></figure>
   <p>More on lead times and capacity in <a href="/spray-shop-scheduling-lead-times.html" style="color:var(--gold);">How to Schedule a Spray Shop</a>.</p>
 
   <h2 id="complete">7. Complete the job</h2>
   <p>When a job is done, mark it complete and pick the completion date. The forms you&rsquo;ve chosen in your settings print with it (for example, the supply docket to go out with the job), and the paint used comes off your stock. Completed jobs move to <strong>History</strong> and are archived after a while, so your active list stays short. You can still open, reprint or reopen any old job, and the formula is still there when a client wants two more doors next year.</p>
-  <p>You can also take photos on a job and link them to a part &mdash; handy for damage that arrived with the parts.</p>
+  <p>You can also take photos on a job, link them to a part, and mark them up with a pen, arrow or circle &mdash; handy for showing damage that arrived with the parts. The marked-up copy is saved alongside the original.</p>
 
   <h2 id="reports">8. Reports<span class="plan">Pro</span></h2>
   <p>Pick a date range (and a client, if you like) and the <strong>Reports</strong> screen shows:</p>
@@ -208,6 +221,7 @@
     <li>average turnaround days, with closures left out</li>
     <li>top colours, a client breakdown and area completed each month</li>
   </ul>
+  <figure><img src="/how-it-works-reports.jpg" alt="PaintWorkz Pro reports: jobs, total area, parts, colours, undercoat, turnaround days and monthly area completed" width="1200" height="582" loading="lazy"><figcaption>Reports from a working shop (dollar figures blurred).</figcaption></figure>
   <p>It&rsquo;s the quickest way to see whether you&rsquo;re busier than last month, and whether the work is actually paying.</p>
 
   <h2 id="staff">9. Staff logins<span class="plan">Pro</span></h2>
