@@ -44,7 +44,7 @@
       <span class="error-icon">⚠️</span>
       <h1>Invalid Reset Link</h1>
       <p class="error-msg" id="errorMsg">This password reset link is missing required information. Please request a new reset link from the app.</p>
-      <a href="https://paintworkz.github.io/PaintWorkz-App/" class="btn">Back to PaintWorkz Pro</a>
+      <a href="https://app.paintworkzpro.com.au/" class="btn">Back to PaintWorkz Pro</a>
       <a href="https://paintworkzpro.com.au" class="btn-secondary">Visit Website</a>
     </div>
 
@@ -89,7 +89,7 @@
     function goToApp() {
       if (!window._resetParams) return;
       const { oobCode, apiKey, lang } = window._resetParams;
-      const appBase = 'https://paintworkz.github.io/PaintWorkz-App/';
+      const appBase = 'https://app.paintworkzpro.com.au/';
       window.location.href = appBase
         + '?mode=resetPassword'
         + '&oobCode=' + encodeURIComponent(oobCode)
