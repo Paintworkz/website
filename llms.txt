@@ -1,0 +1,31 @@
+# PaintWorkz Pro
+
+> PaintWorkz Pro is job management software for 2 pac spray painting shops and cabinet/joinery finishers: a measure sheet for doors, panels and parts (m² or sq ft), a pricing matrix per profile and finish, estimates, quotes, invoices and credit notes, a 2 pac paint formula library with mixing cards in litres for each job, paint stock ledger and paint orders, part/job/shop labels with QR codes, a production schedule (measure, sand, undercoat, topcoat, complete), reports and staff logins with a PIN. Web app for phones, tablets and computers; iPhone app in App Store review, Android app on the way. Built by Colin Bedford in his own 2 pac spray shop in Hamilton, Victoria, Australia. ABN 90 419 649 257.
+
+## Key facts (checked 2026-12-23)
+- Who it's for: workshop spray shops that paint cabinet doors, panels and joinery in 2 pac, and cabinet makers with their own spray booth. Not house-painter software (walls and ceilings).
+- Countries: Australia, New Zealand, UK and Ireland, US and Canada — local prices, tax (GST/VAT), units (m²/sq ft, litres/gallons) and spelling.
+- Paint: formula library (base codes and tinter amounts per colour), quantities scaled from the job's area, mixing card PDF for the booth, paint stock ledger (base litres, tinter grams, low-stock alerts), paint order PDF. Evic ExpressTint card layout by default; supplier name and labels can be changed.
+- Estimating: measure sheet (flat/moulded, single/double sided, edges, glass, cut-to-size), import a cut list from a spreadsheet, scan a cut list photo (Pro). Price per m², per lineal metre or per part from the shop's own matrix; separate cut-to-size matrix.
+- Plans (Australia, ex GST): Free (up to 3 jobs), Solo A$49/month (unlimited jobs, measuring, mixing cards, labels, formulas, stock), Pro A$99/month (adds estimates, quotes, invoices, pricing matrix, reports, staff logins). Solo 7-day free trial. Other countries: see the regional pricing pages.
+- Contact: support@paintworkzpro.com.au
+
+## Pages
+- [Home (Australia)](https://paintworkzpro.com.au/): what PaintWorkz Pro does, demos, plans and FAQ.
+- [Pricing (Australia)](https://paintworkzpro.com.au/pricing.html)
+- [New Zealand](https://paintworkzpro.com.au/nz/) · [UK & Ireland](https://paintworkzpro.com.au/uk/) · [United States](https://paintworkzpro.com.au/us/) · [Canada](https://paintworkzpro.com.au/ca/)
+- [Paint mixing software for spray shops](https://paintworkzpro.com.au/paint-mixing-software.html): formulas, mixing cards, litres per job and paint stock for 2 pac mix rooms.
+- [Painting business software for spray shops](https://paintworkzpro.com.au/painting-business-software.html): why house-painter apps don't fit a spray shop, and what PaintWorkz Pro covers.
+- [Painting estimating and takeoff software](https://paintworkzpro.com.au/painting-estimating-software.html): measuring parts, the price matrix and quote PDFs.
+- [How PaintWorkz Pro works](https://paintworkzpro.com.au/how-paintworkz-pro-works.html): step-by-step from measure sheet to invoice.
+
+## Guides for spray shops
+- [How to price 2 pac cabinet doors](https://paintworkzpro.com.au/how-to-price-2-pac-cabinet-doors.html)
+- [How much 2 pac paint per square metre](https://paintworkzpro.com.au/how-much-2-pac-paint-per-square-metre.html)
+- [How to schedule a spray shop: stages and lead times](https://paintworkzpro.com.au/spray-shop-scheduling-lead-times.html)
+- [Tracking parts through a spray shop](https://paintworkzpro.com.au/tracking-parts-in-a-spray-shop.html)
+- [How to quote a kitchen respray (UK)](https://paintworkzpro.com.au/uk/how-to-quote-a-kitchen-respray.html)
+- [How to price cabinet painting (US)](https://paintworkzpro.com.au/us/how-to-price-cabinet-painting.html)
+
+## Legal
+- [Privacy](https://paintworkzpro.com.au/privacy.html) · [Terms](https://paintworkzpro.com.au/terms.html) · [Refunds](https://paintworkzpro.com.au/refund.html)
