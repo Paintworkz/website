@@ -22,6 +22,24 @@
 - [Spray Shop Software vs Spreadsheets](https://paintworkzpro.com.au/spray-shop-software-vs-spreadsheets.html): Honest comparison of running a spray shop on spreadsheets and paper versus software.
 - [How PaintWorkz Pro works](https://paintworkzpro.com.au/how-paintworkz-pro-works.html): step-by-step from measure sheet to invoice.
 
+## Help: using PaintWorkz Pro
+- [Help centre](https://paintworkzpro.com.au/help/)
+- [Set up your shop](https://paintworkzpro.com.au/help/getting-started.html): Get PaintWorkz Pro ready in about 15 minutes: business details, logo, units and region, door profiles and prices, paint formulas and staff.
+- [The measure sheet](https://paintworkzpro.com.au/help/measure-sheet.html): Measure doors, panels, drawers and custom parts: profile, flat or moulded, sides, edges, glass and cut-to-size, with m² worked out as you go.
+- [Import or scan a cut list](https://paintworkzpro.com.au/help/importing-and-scanning.html): Bring parts in from a CSV spreadsheet or scan a photo or PDF of a cut list, then check every part before it is added.
+- [The pricing matrix](https://paintworkzpro.com.au/help/pricing-matrix.html): Set your paint prices per profile and finish, per m², lineal metre or part, plus the cut-to-size matrix and extra charges.
+- [Estimates, quotes and invoices](https://paintworkzpro.com.au/help/quotes-and-invoices.html): Turn a measured job into an estimate, quote, invoice or credit note PDF with your logo, the client's ABN and tax.
+- [Paint formulas and mixing cards](https://paintworkzpro.com.au/help/paint-formulas-and-mixing-cards.html): Keep a 2 pac formula library, work out the litres for each job and print a mixing card for the spray booth.
+- [Paint stock and paint orders](https://paintworkzpro.com.au/help/paint-stock.html): Track base litres and tinter grams, take stock off as jobs finish, get low-stock warnings and print a paint order.
+- [Labels and QR codes](https://paintworkzpro.com.au/help/labels-and-qr-codes.html): Print part labels, job labels and shop labels with QR codes on standard Avery sheets so no part goes missing.
+- [All the forms](https://paintworkzpro.com.au/help/forms-and-paperwork.html): Supply docket, cover sheet, mixing card, shop label, part and job labels, paint order and batch printing from one job.
+- [The production schedule](https://paintworkzpro.com.au/help/schedule.html): Run every job through measure, sanding, undercoat, inspection, topcoat and complete, with shop closures and an A3 printout.
+- [Clients](https://paintworkzpro.com.au/help/clients.html): Keep each client's details, ABN and default lead time, and see every job, colour and invoice for them.
+- [Reports and the weekly printout](https://paintworkzpro.com.au/help/reports.html): Jobs, m², value and days to complete by week or month, the busiest and quietest weeks, and the weeks with no production.
+- [Staff logins](https://paintworkzpro.com.au/help/staff-logins.html): Give shop staff their own login with a 4-digit PIN: they see jobs, mixing cards and labels, not your prices.
+- [Devices, sync and backups](https://paintworkzpro.com.au/help/devices-and-backups.html): Use PaintWorkz Pro on phones, tablets and the office PC at once, and keep backups of your data.
+- [Plans, trial and billing](https://paintworkzpro.com.au/help/plans-and-billing.html): Free, Solo and Pro plans, the 7-day Solo trial, paying, changing plans, cancelling and deleting your account.
+
 ## Guides for spray shops
 - [How to price 2 pac cabinet doors](https://paintworkzpro.com.au/how-to-price-2-pac-cabinet-doors.html)
 - [How much 2 pac paint per square metre](https://paintworkzpro.com.au/how-much-2-pac-paint-per-square-metre.html)

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Import or scan a cut list &mdash; PaintWorkz Pro Help</title>
+<meta name="description" content="Bring parts in from a CSV spreadsheet or scan a photo or PDF of a cut list, then check every part before it is added.">
+<link rel="canonical" href="https://paintworkzpro.com.au/help/importing-and-scanning.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PaintWorkz Pro">
+<meta property="og:url" content="https://paintworkzpro.com.au/help/importing-and-scanning.html">
+<meta property="og:title" content="Import or scan a cut list | PaintWorkz Pro Help">
+<meta property="og:description" content="Bring parts in from a CSV spreadsheet or scan a photo or PDF of a cut list, then check every part before it is added.">
+<meta property="og:image" content="https://paintworkzpro.com.au/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Import or scan a cut list", "headline": "Import or scan a cut list | PaintWorkz Pro Help", "description": "Bring parts in from a CSV spreadsheet or scan a photo or PDF of a cut list, then check every part before it is added.", "url": "https://paintworkzpro.com.au/help/importing-and-scanning.html", "inLanguage": "en-AU", "author": {"@type": "Person", "name": "Colin Bedford"}, "publisher": {"@type": "Organization", "name": "PaintWorkz Pro", "url": "https://paintworkzpro.com.au/"}, "datePublished": "2026-12-23", "dateModified": "2026-12-23", "image": "https://paintworkzpro.com.au/og-image.png", "about": {"@type": "SoftwareApplication", "name": "PaintWorkz Pro", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, iPhone, Android, Windows, Mac", "url": "https://paintworkzpro.com.au/"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can it read a handwritten cut list?", "acceptedAnswer": {"@type": "Answer", "text": "It reads printed and clear handwritten lists, but always check every part before adding it."}}, {"@type": "Question", "name": "Is there a limit on scans?", "acceptedAnswer": {"@type": "Answer", "text": "Pro includes a daily and monthly allowance that suits normal shop use."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://paintworkzpro.com.au/"}, {"@type": "ListItem", "position": 2, "name": "Import or scan a cut list", "item": "https://paintworkzpro.com.au/help/importing-and-scanning.html"}]}]</script>
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #d4af37; --gold-light: #f0d060;
+    --black: #0a0a0a; --dark: #111111; --card: #1a1a1a;
+    --border: #2a2a2a; --text: #e8e8e8; --muted: #888; --green: #4caf50;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--black); color: var(--text); font-family: 'DM Sans', sans-serif; font-size: 16px; line-height: 1.6; }
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 40px; background: rgba(10,10,10,0.95);
+    backdrop-filter: blur(12px); border-bottom: 1px solid rgba(212,175,55,0.15);
+  }
+  .nav-logo { font-family: 'Bebas Neue', sans-serif; font-size: 24px; letter-spacing: 2px; color: var(--gold); text-decoration: none; }
+  .nav-logo span { color: #fff; }
+  .nav-links { display: flex; gap: 32px; align-items: center; }
+  .nav-links a { color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px; transition: color 0.2s; }
+  .nav-links a:hover, .nav-links a.active { color: var(--gold); }
+  .nav-cta { background: var(--gold) !important; color: #000 !important; padding: 9px 20px; border-radius: 6px; font-weight: 700 !important; }
+  .nav-cta:hover { background: var(--gold-light) !important; }
+  main { max-width: 1000px; margin: 0 auto; padding: 140px 24px 100px; }
+  .section-tag { font-size: 11px; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 3px; margin-bottom: 14px; display: block; }
+  h1 { font-family: 'Bebas Neue', sans-serif; font-size: clamp(36px, 6vw, 64px); letter-spacing: 2px; color: #fff; line-height: 1; margin-bottom: 16px; }
+  .lead { font-size: 18px; color: var(--muted); font-weight: 300; margin-bottom: 56px; }
+  footer { background: var(--dark); border-top: 1px solid var(--border); padding: 32px 40px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+  .footer-logo { font-family: 'Bebas Neue', sans-serif; font-size: 20px; color: var(--gold); letter-spacing: 2px; }
+  .footer-logo span { color: #fff; }
+  .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+  .footer-links a { font-size: 13px; color: var(--muted); text-decoration: none; }
+  .footer-links a:hover { color: var(--gold); }
+  .footer-copy { font-size: 12px; color: var(--muted); width: 100%; text-align: center; margin-top: 8px; }
+  
+  article { max-width: 760px; }
+  article h2 { font-family: 'Bebas Neue', sans-serif; font-size: 34px; letter-spacing: 1.5px; color: #fff; margin: 48px 0 14px; line-height: 1.1; }
+  article h3 { font-size: 17px; font-weight: 700; color: var(--gold); margin: 28px 0 8px; }
+  article p { color: var(--text); margin-bottom: 16px; }
+  article ul, article ol { margin: 0 0 18px 22px; }
+  article li { margin-bottom: 8px; }
+  article strong { color: #fff; }
+  .byline { font-size: 13px; color: var(--muted); margin: -36px 0 40px; }
+  .box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 22px 0; }
+  .box.gold { border-color: rgba(212,175,55,0.35); background: rgba(212,175,55,0.06); }
+  .box p:last-child { margin-bottom: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 18px 0 24px; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--gold); font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  .table-wrap { overflow-x: auto; }
+  .cta { margin: 56px 0 0; padding: 32px; border-radius: 16px; background: linear-gradient(160deg, #1e1a0a, #1a1a1a); border: 1px solid rgba(212,175,55,0.35); }
+  .cta h2 { margin-top: 0; }
+  .btn { display: inline-block; background: var(--gold); color: #000; font-weight: 700; padding: 13px 26px; border-radius: 8px; text-decoration: none; margin-top: 6px; }
+  .btn:hover { background: var(--gold-light); }
+  .muted { color: var(--muted); font-size: 13px; }
+  @media (max-width: 768px) { nav { padding: 14px 20px; } .nav-links { display: none; } main { padding: 110px 16px 72px; } footer { flex-direction: column; text-align: center; } .cta { padding: 24px 18px; } th, td { padding: 8px 6px; } }
+
+  .guide-list { display: grid; gap: 16px; margin-top: 8px; }
+  .guide-card { display: block; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; text-decoration: none; transition: border-color .2s; }
+  .guide-card:hover { border-color: var(--gold); }
+  .guide-card .tag { font-size: 11px; color: var(--gold); text-transform: uppercase; letter-spacing: 2px; font-weight: 700; }
+  .guide-card h3 { color: #fff; margin: 6px 0 6px; font-size: 18px; }
+  .guide-card p { color: var(--muted); font-size: 14px; margin: 0; }
+  .related { margin-top: 40px; font-size: 14px; color: var(--muted); }
+  .related a { color: var(--gold); }
+
+  .toc { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px 24px; margin: 24px 0 8px; }
+  .toc p { margin: 0 0 8px; color: var(--gold); font-size: 12px; text-transform: uppercase; letter-spacing: 2px; font-weight: 700; }
+  .toc ol { margin: 0; padding-left: 20px; }
+  .toc li { margin: 4px 0; }
+  .toc a { color: #ddd; text-decoration: none; }
+  .toc a:hover { color: var(--gold); }
+  figure { margin: 28px 0; }
+  figure img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); }
+  figure figcaption { color: var(--muted, #999); font-size: 13px; margin-top: 8px; text-align: center; }
+  .fig-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 28px 0; }
+  .fig-pair figure { margin: 0; }
+  @media (max-width: 640px) { .fig-pair { grid-template-columns: 1fr; } }
+  .plan { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold); border-radius: 999px; padding: 1px 8px; margin-left: 6px; vertical-align: middle; }
+</style>
+<style>.footer-social a:hover{color:var(--gold,#d4af37)!important;border-color:var(--gold,#d4af37)!important}</style>
+</head>
+
+<body>
+<nav>
+  <a href="/" class="nav-logo">PaintWorkz<span> Pro</span></a>
+  <div class="nav-links">
+    <a href="/#features">Features</a>
+    <a href="/guides.html">Guides</a>
+    <a href="/help/">Help</a>
+    <a href="/pricing.html">Pricing</a>
+    <a href="/#about">About</a>
+    <a href="https://app.paintworkzpro.com.au/" class="nav-cta" target="_blank">Open App &rarr;</a>
+  </div>
+</nav>
+<main>
+<article>
+  <span class="section-tag">Help</span>
+  <h1>Import or scan a cut list</h1>
+  <p class="lead">Bring parts in from a CSV spreadsheet or scan a photo or PDF of a cut list, then check every part before it is added.</p>
+  <p class="byline">By Colin Bedford, who built PaintWorkz Pro in his own 2 pac spray shop in Hamilton, Victoria &middot; Updated December 2026</p>
+  <p>If the joiner sends you a cut list, you don't have to type it in.</p>
+  <h2>Import a spreadsheet (CSV)</h2>
+  <p>On the Measure tab tap <strong>Import parts</strong> and choose a CSV file (or paste one). Columns are matched by name &mdash; length, width, quantity, description and so on &mdash; and you can download a template to start from. Excel files need saving as CSV first (File &rarr; Save As &rarr; CSV).</p>
+  <h2>Scan a cut list <span class="plan">Pro</span></h2>
+  <p>Tap <strong>Scan a photo or PDF of the cut list</strong>. The AI reads the parts list and lays it out for you to check.</p>
+  <h2>Check before adding</h2>
+  <p>Whichever way they come in, every row is shown for you to check and fix before anything is added to the job. Nothing goes in without you seeing it.</p>
+  <p class="muted">Scans are sent through our server to Anthropic's Claude AI to read the list. By default it isn't used to train the AI and is deleted within 30 days. See the <a href="/privacy.html" style="color:var(--gold);">privacy policy</a>.</p>
+
+  <h2 id="faq">Questions</h2>
+<h3>Can it read a handwritten cut list?</h3>
+<p>It reads printed and clear handwritten lists, but always check every part before adding it.</p>
+<h3>Is there a limit on scans?</h3>
+<p>Pro includes a daily and monthly allowance that suits normal shop use.</p>
+
+  <div class="cta">
+    <h2>Try it on your next job</h2>
+    <p>Start on the Free plan (up to 3 jobs, no card), or try Solo free for 7 days. Works in the browser on a phone, tablet or the office PC.</p>
+    <a class="btn" href="https://app.paintworkzpro.com.au/" target="_blank" rel="noopener">Open PaintWorkz Pro &rarr;</a>
+    <p class="muted" style="margin-top:12px;">Australia: Solo A$49 and Pro A$99 a month ex GST &middot; <a href="/pricing.html" style="color:var(--gold);">Pricing</a> &middot; <a href="/nz/pricing.html" style="color:var(--gold);">New Zealand prices</a></p>
+  </div>
+  <p class="related">More: <a href="/help/getting-started.html">Set up your shop</a> &middot; <a href="/help/measure-sheet.html">The measure sheet</a> &middot; <a href="/help/importing-and-scanning.html" aria-current="page">Import or scan a cut list</a> &middot; <a href="/help/pricing-matrix.html">The pricing matrix</a> &middot; <a href="/help/quotes-and-invoices.html">Estimates, quotes and invoices</a> &middot; <a href="/help/paint-formulas-and-mixing-cards.html">Paint formulas and mixing cards</a> &middot; <a href="/help/paint-stock.html">Paint stock and paint orders</a> &middot; <a href="/help/labels-and-qr-codes.html">Labels and QR codes</a> &middot; <a href="/help/forms-and-paperwork.html">All the forms</a> &middot; <a href="/help/schedule.html">The production schedule</a> &middot; <a href="/help/clients.html">Clients</a> &middot; <a href="/help/reports.html">Reports and the weekly printout</a> &middot; <a href="/help/staff-logins.html">Staff logins</a> &middot; <a href="/help/devices-and-backups.html">Devices, sync and backups</a> &middot; <a href="/help/plans-and-billing.html">Plans, trial and billing</a> &middot; <a href="/help/">All help</a></p>
+</article>
+</main>
+<footer>
+  <div class="footer-logo">PaintWorkz<span> Pro</span></div>
+  <div class="footer-links">
+    <a href="/">Home</a>
+    <a href="/pricing.html">Pricing</a>
+    <a href="/guides.html">Guides</a>
+    <a href="/help/">Help</a>
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/refund.html">Refund Policy</a>
+    <a href="https://app.paintworkzpro.com.au/" target="_blank">Open App</a>
+  </div>
+  <div class="footer-copy">Questions? <a href="mailto:support@paintworkzpro.com.au" style="color:var(--gold); text-decoration:none;">support@paintworkzpro.com.au</a><br>&copy; 2026 Colin Bedford (ABN 90 419 649 257) &middot; Victoria, Australia</div>
+  <div class="footer-social" style="width:100%;text-align:center;margin:14px 0 6px;">
+    <a href="https://www.facebook.com/profile.php?id=61582031677275" target="_blank" rel="noopener" aria-label="PaintWorkz Pro on Facebook" title="PaintWorkz Pro on Facebook" style="display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.14);color:var(--muted, #999);text-decoration:none;margin:0 5px;"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a>
+    <a href="https://www.instagram.com/paintworkzpro/" target="_blank" rel="noopener" aria-label="PaintWorkz Pro on Instagram" title="PaintWorkz Pro on Instagram" style="display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.14);color:var(--muted, #999);text-decoration:none;margin:0 5px;"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.88 5.88 0 0 0-2.13 1.38A5.88 5.88 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13a5.88 5.88 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.88 5.88 0 0 0 2.13-1.38 5.88 5.88 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.88 5.88 0 0 0-1.38-2.13A5.88 5.88 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg></a>
+  </div>
+</footer>
+</body>
+</html>
